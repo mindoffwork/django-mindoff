@@ -3,6 +3,7 @@
 ## Recent Changes
 
 ### Internal
+- ⬆️ Update pymdown-extensions requirement from <13.0,>=10.0 to >=10.0,<14.0 ([#75](https://github.com/mindoffwork/django-mindoff/pull/75))
 - ⬆️ Update pyarrow requirement from <26.0.0,>=17.0.0 to >=17.0.0,<27.0.0 ([#73](https://github.com/mindoffwork/django-mindoff/pull/73))
 
 ## v0.9.1
